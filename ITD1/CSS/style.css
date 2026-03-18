@@ -1,0 +1,21 @@
+/* This line of code is changing the background color of the webpage */
+body {
+  background-color: #b7e5cd;
+}
+
+/* This line of code is changing the color of the h1 */
+
+h1 {
+  color: #305669;
+}
+
+/* This line of code is changing the color of the h3 */
+h3 {
+  color: #016b61;
+}
+
+/* This line of code is changing the color of the paragraph */
+
+p {
+  color: #456882;
+}
